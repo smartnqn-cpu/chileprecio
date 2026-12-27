@@ -15,7 +15,7 @@ ChilePrecio es una app Android gratuita y de código abierto que pasa precios en
 
 - **Última versión (APK):** [GitHub Releases · ChilePrecio 1.4](https://github.com/smartnqn-cpu/chileprecio/releases/latest)
 - **Página de descarga con guía paso a paso:** [tienda.smartnqn.workers.dev/chileprecio](https://tienda.smartnqn.workers.dev/chileprecio/)
-- **¿Te sirve la app?** Podés [invitarme un cafecito ☕ en Cafecito](https://cafecito.app/originalsmartnqn) para apoyar su mantenimiento.
+- **¿Te sirve la app?** Podés [invitarme un cafecito ☕ en Cafecito](https://cafecito.app/smartnqn) para apoyar su mantenimiento.
 
 | Dato | Valor |
 |---|---|
@@ -206,9 +206,9 @@ ChilePrecio/
 
 ChilePrecio es **gratis, sin publicidad y de código abierto**. Si te resulta útil y querés ayudar a que siga recibiendo mantenimiento y mejoras, podés invitarme un cafecito:
 
-[![Invitame un cafecito](https://img.shields.io/badge/%E2%98%95_Invitame_un_cafecito-cafecito.app%2Foriginalsmartnqn-fbbf24?style=for-the-badge)](https://cafecito.app/originalsmartnqn)
+[![Invitame un cafecito](https://img.shields.io/badge/%E2%98%95_Invitame_un_cafecito-cafecito.app%2Fsmartnqn-fbbf24?style=for-the-badge)](https://cafecito.app/smartnqn)
 
-👉 **[cafecito.app/originalsmartnqn](https://cafecito.app/originalsmartnqn)**
+👉 **[cafecito.app/smartnqn](https://cafecito.app/smartnqn)**
 
 Es totalmente opcional: la app y el código siguen siendo gratuitos y abiertos, con o sin cafecito. ¡Gracias!
 
