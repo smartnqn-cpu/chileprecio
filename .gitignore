@@ -1,0 +1,30 @@
+# Gradle / Android Studio
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.ap_
+*.dex
+*.class
+*.log
+
+# APKs y firmas (los APKs se publican en GitHub Releases, no en el repo)
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Publicación local (HomeDroid / página propia), fuera del repo público
+web-descarga/
+subir-web-descarga.ps1
+PUBLICACION-LOCAL.md
+
+# Sistema
+.DS_Store
+Thumbs.db

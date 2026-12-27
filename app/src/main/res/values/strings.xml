@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChilePrecio</string>
+    <string name="scanner_title">Escanear código</string>
+    <string name="scanner_hint">Apuntá al código de barras o QR</string>
+    <string name="scanner_permission_title">Permiso de cámara</string>
+    <string name="scanner_permission_text">ChilePrecio usa la cámara solo para leer códigos de barras y QR. No se guardan fotos ni video.</string>
+    <string name="scanner_permission_button">Permitir cámara</string>
+    <string name="scanner_open_settings">Abrir ajustes</string>
+    <string name="scanner_back">Volver</string>
+    <string name="scanner_flash_on">Apagar linterna</string>
+    <string name="scanner_flash_off">Encender linterna</string>
+</resources>
